@@ -1,0 +1,2 @@
+import Link from 'next/link';
+export default function ScenarioPage({params}:{params:{id:string}}){return <main className="mx-auto max-w-3xl p-8"><h1 className="text-3xl font-bold">Shared CloudWise scenario</h1><p className="mt-3 text-slate-400">Scenario ID: {params.id}</p><p className="mt-4">Open the scenario through the API or return to the advisor.</p><Link className="btn inline-block mt-5" href="/">Open CloudWise</Link><p className="mt-4 text-sm"><a className="text-blue-300 underline" href={`/api/scenarios/${params.id}`}>View scenario JSON</a></p></main>}
