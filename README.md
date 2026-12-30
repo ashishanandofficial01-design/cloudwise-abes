@@ -10,7 +10,7 @@ Cloud service, deployment and cost advisor for Fundamental Cloud Computing (25VA
 - **Public GitHub repository:** https://github.com/ashishanandofficial01-design/cloudwise-abes
 - **Example saved scenario:** https://cloudwise-abes-theta.vercel.app/scenario/fb1b680cfd1f
 - **Scenario comparison:** https://cloudwise-abes-theta.vercel.app/compare
-- **Demo video:** Add the actual unlisted YouTube or Google Drive URL after recording and uploading. No video URL has been created yet.
+- **Demo video:** https://drive.google.com/file/d/1mGpDWxXtQjejh4bX7kx_6foFwXkoOB8d/view?usp=sharing
 
 ## 1. Project details
 
