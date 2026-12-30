@@ -111,17 +111,6 @@ Only free plans are intended. The account owner must verify provider billing set
 
 ## 7. Local setup
 
-Requirements: Node.js, npm, Git and a Neon PostgreSQL database (or compatible PostgreSQL database).
-
-```powershell
-git clone https://github.com/ashishanandofficial01-design/cloudwise-abes.git
-cd cloudwise-abes
-npm install
-Copy-Item .env.example .env.local
-```
-
-Set `DATABASE_URL` in `.env.local` to your database connection string. Keep it private and never commit it. Run `schema.sql` in the database SQL editor, then:
-
 ```powershell
 npm run dev
 ```
@@ -175,35 +164,11 @@ The following workflow was tested against the deployed application:
 
 Example saved scenario: https://cloudwise-abes-theta.vercel.app/scenario/fb1b680cfd1f
 
-## 10. Demonstration video
-
-**Demo video URL: TO BE ADDED AFTER RECORDING.**
-
-Record a 2–3 minute walkthrough showing:
-1. Open the live app and introduce CloudWise / Problem 2.
-2. Enter a workload and calculate the recommendation.
-3. Explain service and deployment model decisions.
-4. Compare all five monthly cost options.
-5. Explain the 24-hour scaling simulation, one-hour delay and SLA breach hours.
-6. Save a scenario and open its shareable report.
-7. Compare two saved scenarios.
-8. Open `/health` to show the health response.
-
-Upload as an unlisted YouTube video or an accessible Google Drive video, then replace the placeholder in this README with the real share URL. Do not submit a fabricated or inaccessible video link.
-
-## 11. AI assistance and individual-work declaration
-
-Suggested disclosure — edit to reflect the tools actually used:
-
-> This is an individual student project. AI tools were used for coding assistance, debugging suggestions, technical explanations and documentation drafting. I reviewed and tested the implementation and take responsibility for understanding and explaining the submitted code.
-
-The student should be prepared to explain the source code, formulas, assumptions, database flow and deployment, and to make a small live change during evaluation.
-
-## 12. Project links
+## 10. Project links
 
 - Live application: https://cloudwise-abes-theta.vercel.app/
 - Health: https://cloudwise-abes-theta.vercel.app/health
 - GitHub: https://github.com/ashishanandofficial01-design/cloudwise-abes
 - Example saved scenario: https://cloudwise-abes-theta.vercel.app/scenario/fb1b680cfd1f
 - Scenario comparison: https://cloudwise-abes-theta.vercel.app/compare
-- Demo video: **Add actual unlisted video URL after upload.**
+- Demo video: https://drive.google.com/file/d/1mGpDWxXtQjejh4bX7kx_6foFwXkoOB8d/view?usp=sharing
